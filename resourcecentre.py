@@ -42,10 +42,7 @@ def go():
     while choice != 0:
 
         if choice == 1:
-            print("")
-            print("==============================================")
             print("Add an item")
-            print("==============================================")
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -64,10 +61,7 @@ def go():
                 print("Invalid item type.")
 
         elif choice == 2:
-            print("")
-            print("==============================================")
             print("Display available items")
-            print("==============================================")
             for i in camera:
                 if i[2] == "Yes":
                     print(i[0], i[1])
@@ -76,10 +70,7 @@ def go():
                     print(i[0], i[1])
 
         elif choice == 3:
-            print("")
-            print("==============================================")
             print("Loan an item")
-            print("==============================================")
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -112,10 +103,7 @@ def go():
                 print("Invalid item type.")
 
         elif choice == 4:
-            print("")
-            print("==============================================")
             print("Return an item")
-            print("==============================================")
             print("\nItem types:")
             print("1. Digital Camera")
             print("2. Laptop")
@@ -138,8 +126,6 @@ def go():
                 print("Invalid item type.")
 
         elif choice == 5:
-            print("")
-            print("==============================================")
             print("Cameras available:", count_available(c))
             print("Laptops available:", count_available(l))
         else:
